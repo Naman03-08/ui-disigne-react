@@ -6,22 +6,22 @@ import Section2 from './components/section2/section2'
 const App = () => {
   const users = [
     {
-      img : "https://images.unsplash.com/photo-1762341104634-998bbee0ccba?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      img : "https://plus.unsplash.com/premium_photo-1661630621969-6d9faac03f9f?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
       intro : "Premium users, who have a stable income and are satisfied with the existing services.",
       number : 1,
       tags : "Satasfied"
     },
    {
-      img : "https://plus.unsplash.com/premium_photo-1683133457579-baf5689d4d73?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      img : "https://images.unsplash.com/photo-1683349378951-59c49e314ece?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
       intro : "Regular customers, who frequently use online banking and prefer digital transactions",
       number : 2,
       tags : "Satasfied"
     },
     {
-      img : "https://plus.unsplash.com/premium_photo-1661349653775-aaee1cc05de4?q=80&w=1286&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      img : "https://plus.unsplash.com/premium_photo-1678453147620-d4866d7562e8?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
       intro : "Potential buyers, who have sufficient funds and are interested in exploring new products.",
       number : 3,
-      tags : "unSatasfied"
+      tags : "UnSatasfied"
     },
     // },
     // {
