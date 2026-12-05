@@ -12,6 +12,7 @@ const Leftside = () => {
           Depending on customer satasfactory and access to bank products,
           potential target audiance can be divided into three groups
         </div>
+        
         <div className="middle-text-arrow">
           <svg
             xmlns="http://www.w3.org/2000/svg"
